@@ -9,6 +9,7 @@ LinkedLing, is a website for users to see other users' posts, browse job posting
 * Users can't use certain features without logging in (like posting and commenting).
 * Logged-in users are directed to their home feed where posts made by other users are shown.
 
+
 ## 2. Posts
 
 * All users can see a selection of the most recent Posts.
@@ -17,7 +18,15 @@ LinkedLing, is a website for users to see other users' posts, browse job posting
 * Logged-in users can delete a previous post.
 
 
-## 3. Messages
+## 3. Comments
+
+* All users can see a list of comments for posts.
+* Logged-in users can create a new comment for posts.
+* Logged-in users can edit their previous comments.
+* Logged-in users can delete their previous comments.
+
+
+## 4. Messages
 
 * Logged-in users can see a list of the most recent conversations with other users.
 * Logged-in users can start a new conversation by sending/receiving messages with other users.
@@ -25,18 +34,12 @@ LinkedLing, is a website for users to see other users' posts, browse job posting
 * Logged-in users can delete their message by clicking a Delete button associated with the message.
 
 
-## 4. Jobs
+## 5. Jobs
 
 * All users & nonusers can see a list of recent job postings.
 * Logged-in users can post a new job position.
 * Logged-in users can edit their previous job positions.
 * Logged-in users can delete their previous job positions.
-
-## 5. Comments
-* All users can see a list of comments for posts.
-* Logged-in users can create a new comment for posts.
-* Logged-in users can edit their previous comments.
-* Logged-in users can delete their previous comments.
 
 
 ## Bonus
