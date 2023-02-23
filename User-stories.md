@@ -86,7 +86,7 @@
 * As a logged-in user, I want to be able to edit my comments by clicking an Edit button associated with the comments.
   * So that I can fix any errors I make in my previous comments.
 
-### Delete comments
+### Delete Comments
 
 * As a logged-in user, I want to be able to delete my comments by clicking a Delete button associated with the comment.
   * So that when I realize I shouldn't have publicly said something, I can easily remove it.
