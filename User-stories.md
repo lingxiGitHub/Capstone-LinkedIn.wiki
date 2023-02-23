@@ -92,7 +92,7 @@
   * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 
-## LinkedIn-Messaging
+## LinkedIn-Messages
 
 ### Create Messages
 
