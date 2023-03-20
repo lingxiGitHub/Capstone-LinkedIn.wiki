@@ -34,20 +34,15 @@ LinkedLing, is a website for users to see other users' posts, browse job posting
 * Logged-in users can delete their message by clicking a Delete button associated with the message.
 
 
-## 5. Jobs
-
-* All users & nonusers can see a list of recent job postings.
-* Logged-in users can post a new job position.
-* Logged-in users can edit their previous job positions.
-* Logged-in users can delete their previous job positions.
-
-
-## Bonus
-## 6. Likes
+## 5. Likes
 
 * Logged-in users can like other users' posts.
 * Logged-in users can un-like/delete their likes.
+* Logged-in users can see a list of people who liked the posts.
 
-## 7. Search
+## 6. Connect
 
-* All users can search a keyword to find related posts/jobs.
+* Logged-in users can connect with other users.
+* Logged-in users can disconnect from other users.
+* Logged-in users can view a list of connections in the "My Network" tab.
+
